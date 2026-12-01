@@ -13,6 +13,13 @@ android.archs = arm64-v8a
 android.accept_sdk_license = True
 android.allow_backup = False
 
+# Use the last stable python-for-android release (Python 3.11).
+# The newest development version uses Python 3.14, which Kivy 2.3 does not support.
+p4a.branch = v2024.01.21
+android.api = 33
+android.minapi = 24
+android.ndk = 25b
+
 [buildozer]
 log_level = 2
 warn_on_root = 0
